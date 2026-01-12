@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NCKU_ME73A 雪見泰雅之旅</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #2d5a27; --accent: #d35400; --bg: #f4f4f4; }
+        body { font-family: 'Noto Sans TC', sans-serif; background: var(--bg); margin: 0; line-height: 1.6; }
+        .container { max-width: 900px; margin: 0 auto; padding: 20px; background: #fff; }
+        header { 
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url('img1.jpg');
+            background-size: cover; background-position: center; height: 40vh;
+            display: flex; align-items: center; justify-content: center; color: white; text-align: center;
+        }
+        h1 { font-size: 2rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.7); }
+        .section-box { margin-bottom: 40px; }
+        .title-tag { 
+            background: var(--primary); color: white; padding: 5px 15px; 
+            border-radius: 20px; font-size: 1.1rem; display: inline-block; margin-bottom: 15px;
+        }
+        /* 照片網格系統 - 如第二版般在手機上自動調整 */
+        .photo-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px; margin-top: 10px;
+        }
+        .photo-card { border-radius: 10px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.1); background: #fff; }
+        .photo-card img { width: 100%; height: auto; display: block; }
+        .caption { padding: 10px; font-size: 0.9rem; color: #666; text-align: center; border-top: 1px solid #eee; }
+
+        /* 對話框樣式 */
+        .chat-area { background: #7494ab; padding: 20px; border-radius: 15px; margin-top: 20px; }
+        .bubble { 
+            max-width: 85%; padding: 10px 15px; border-radius: 15px; margin-bottom: 15px; font-size: 0.95rem;
+            position: relative; line-height: 1.4;
+        }
+        .left { background: white; align-self: flex-start; }
+        .right { background: #95ec69; margin-left: auto; }
+        .name { font-size: 0.75rem; color: #eee; margin-bottom: 3px; display: block; }
+
+        @media (max-width: 600px) { h1 { font-size: 1.5rem; } .photo-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <div>
+        <h1>NCKU_ME73A 雪見泰雅之旅</h1>
+        <p>2019.1.15 - 1.16</p>
+    </div>
+</header>
+
+<div class="container">
+    <div class="section-box">
+        <span class="title-tag">啟程：卓蘭大峽谷 & 泰安部落</span>
+        <p>歡迎光臨泰安鄉！同學們從各地匯聚，展開兩天一夜雪霸國家公園與泰雅部落的自然與文化洗禮。</p>
+        <div class="photo-grid">
+            <div class="photo-card"><img src="img1.jpg"><div class="caption">雪見之旅</div></div>
+            <div class="photo-card"><img src="img2.jpg"><div class="caption">歡迎光臨泰安鄉</div></div>
+            <div class="photo-card"><img src="img3.jpg"><div class="caption">卓蘭大峽谷</div></div>
+            <div class="photo-card"><img src="img4.jpg"><div class="caption">卓蘭大峽谷</div></div>
+            <div class="photo-card"><img src="img5.jpg"><div class="caption">：壯闊的地景，見證大自然的鬼斧神工</div></div>
+            <div class="photo-card"><img src="img6.jpg"><div class="caption">泰安部落合影</div></div>
+            <div class="photo-card"><img src="img6-2.jpg"><div class="caption">泰安部落</div></div>
+            <div class="photo-card"><img src="img6-3.jpg"><div class="caption">泰安部落</div></div>
+            <div class="photo-card"><img src="img6-4.jpg"><div class="caption">象鼻古道</div></div>
+            <div class="photo-card"><img src="img6-5.jpg"><div class="caption">泰安部落</div></div>
+
+        </div>
+    </div>
+
+    <div class="section-box">
+        <span class="title-tag">都瑪斯民宿：泰雅文化與射箭體驗</span>
+        <div class="photo-grid">
+            <div class="photo-card"><img src="img7.jpg"><div class="caption">都瑪斯民宿</div></div>
+            <div class="photo-card"><img src="img8.jpg"><div class="caption">都瑪斯民宿</div></div>
+            <div class="photo-card"><img src="img10.jpg"><div class="caption">架式十足</div></div>
+            <div class="photo-card"><img src="img11.jpg"><div class="caption">架式十足</div></div>
+            <div class="photo-card"><img src="img12.jpg"><div class="caption">慢慢來</div></div>
+            <div class="photo-card"><img src="img13.jpg"><div class="caption">民宿茶敘</div></div>
+            <div class="photo-card"><img src="img14.jpg"><div class="caption">民宿茶敘</div></div>
+            <div class="photo-card"><img src="img15.jpg"><div class="caption">民宿茶敘</div></div>
+            <div class="photo-card"><img src="img15-2.jpg"><div class="caption">民宿茶敘</div></div>
+            <div class="photo-card"><img src="img15-3.jpg"><div class="caption">民宿茶敘</div></div>
+            <div class="photo-card"><img src="img15-4.jpg"><div class="caption">民宿茶敘</div></div>
+            <div class="photo-card"><img src="img15-5.jpg"><div class="caption">民宿茶敘</div></div>
+
+
+
+        </div>
+    </div>
+
+    <div class="section-box" style="background: #222; padding: 20px; border-radius: 10px; color: white;">
+        <span class="title-tag" style="background: var(--accent);">🔥 歡樂營火晚會與搗麻糬</span>
+        <p>熱騰騰的麻糬，配上暖心的營火，還有大家難忘的超級助興演出。</p>
+        <div class="photo-grid">
+            <div class="photo-card"><img src="img16.jpg"><div class="caption">搗麻糬體驗</div></div>
+            <div class="photo-card"><img src="img19.jpg"><div class="caption">營火點燃</div></div>
+            <div class="photo-card"><img src="img23.jpg"><div class="caption">載歌載舞</div></div>
+            <div class="photo-card"><img src="img24.jpg"><div class="caption">有幹與瑪鳳的世紀婚禮演出</div></div>
+        </div>
+    </div>
+
+    <div class="section-box">
+        <span class="title-tag">Day 2：雪霸國家公園・雪見遊憩區</span>
+        <div class="photo-grid">
+            <div class="photo-card"><img src="img32.jpg"><div class="caption">都瑪斯之晨</div></div>
+            <div class="photo-card"><img src="img36.jpg"><div class="caption">雪霸國家公園界標</div></div>
+            <div class="photo-card"><img src="img37.jpg"><div class="caption">雪見步道導覽</div></div>
+            <div class="photo-card"><img src="img38.jpg"><div class="caption">雪見步道導覽</div></div>
+            <div class="photo-card"><img src="img39.jpg"><div class="caption">雪見步道導覽</div></div>
+            <div class="photo-card"><img src="img40.jpg"><div class="caption">雪見步道導覽</div></div>
+            <div class="photo-card"><img src="img41.jpg"><div class="caption">雪見步道導覽</div></div>
+            <div class="photo-card"><img src="img42.jpg"><div class="caption">雪見步道導覽</div></div>
+            <div class="photo-card"><img src="img43.jpg"><div class="caption">雪見步道導覽</div></div>
+            <div class="photo-card"><img src="img44.jpg"><div class="caption">雪見步道導覽</div></div>
+            <div class="photo-card"><img src="img45.jpg"><div class="caption">咖啡午餐時間</div></div>
+            <div class="photo-card"><img src="img46.jpg"><div class="caption">咖啡午餐時間</div></div>
+            <div class="photo-card"><img src="img47.jpg"><div class="caption">咖啡午餐時間</div></div>
+            <div class="photo-card"><img src="img48.jpg"><div class="caption">咖啡午餐時間</div></div>
+            <div class="photo-card"><img src="img49.jpg"><div class="caption">咖啡午餐時間</div></div>
+            <div class="photo-card"><img src="img50.jpg"><div class="caption">咖啡午餐時間</div></div>
+            <div class="photo-card"><img src="img51.jpg"><div class="caption">咖啡午餐時間</div></div>
+            <div class="photo-card"><img src="img52.jpg"><div class="caption">咖啡午餐時間</div></div>
+            <div class="photo-card"><img src="img53.jpg"><div class="caption">咖啡午餐時間</div></div>
+            <div class="photo-card"><img src="img54.jpg"><div class="caption">咖啡午餐時間</div></div>
+            <div class="photo-card"><img src="img55.jpg"><div class="caption">丸田砲台遺址</div></div>
+            <div class="photo-card"><img src="img56.jpg"><div class="caption">丸田砲台遺址</div></div>
+            <div class="photo-card"><img src="img59.jpg"><div class="caption">丸田砲台遺址</div></div>
+            <div class="photo-card"><img src="img60.jpg"><div class="caption">致贈導遊謝金</div></div>
+
+        </div>
+    </div>
+
+    <div class="section-box">
+        <span class="title-tag">💬 旅途迴響回顧</span>
+        <div class="chat-area">
+            <div class="name">牧董</div>
+            <div class="bubble left">丈翁啊！又乾了，缺您啦！下次向女兒及孫女請假，眾樂樂啦！</div>
+            <div class="name">丈翁</div>
+            <div class="bubble left">旅遊愉快！看大家有模有樣的，一定吃得很愉快入味吧！？真想！下次一定乾！</div>
+
+           
+
+            <div class="name">K 嫂</div>
+            <div class="bubble left">您辛苦的取鏡，我們專心的聽講。完美。辛苦、感動超級，感謝你們。</div>
+            <div class="name">鴨翁</div>
+            <div class="bubble left">謝謝詩牧 2 翁的安排，及屏翁的超級助興演出，難得的南北同學 2 天遊。 </div>
+
+            <div class="name">jms</div>
+            <div class="bubble right">感謝行程順利圓滿！感謝大家充分配合！感謝領隊發揮功能！尤其是在結帳時，在加菜上，在馬告咖啡……更感謝有幹與瑪鳳的熱鬧世紀婚禮，笑聲不斷！</div>
+
+            <div class="name">屏翁</div>
+            <div class="bubble left">圓滿順利成功的同學賢伉儷們的 2 天 1 夜旅遊！謝謝大家！有您們真好！後會有期 !…………</div>
+            <div class="name">丈翁</div>
+            <div class="bubble left">讚</div>
+            <div class="name">笛翁</div>
+            <div class="bubble left">讚</div>
+
+            <div class="name">陀翁</div>
+            <div class="bubble left">感謝泰雅部落雪見之旅順利圓滿，後會有期。</div>
+
+            <div class="name">牧董</div>
+            <div class="bubble left">還好只去兩天，還沒看到太陽，否則手機要塞爆了，下次要帶特大號的手機去喔！</div>
+
+            <div class="name">jms</div>
+            <div class="bubble right">別怕！買個記憶卡裝上去就夠閣下拍 N 天了！顯然領隊真需要用點心，用完點心去買個記憶卡就能讓我們感動了！</div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>NCKU_ME73A 旅遊團 © 2019<br>See You Next Time!</p>
+</footer>
+
+</body>
+</html>
